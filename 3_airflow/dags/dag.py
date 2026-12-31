@@ -130,7 +130,7 @@ my_cosmos_dag = DbtDag(
     schedule="@daily",
 
     # Data a partir da qual o Airflow considera o DAG válido para agendar execuções
-    start_date=datetime(2025, 12, 15),
+    start_date=datetime(2026, 12, 31),
 
     # catchup=False impede que o Airflow tente executar dias passados automaticamente
     # (senão ele criaria execuções retroativas desde start_date até hoje)
